@@ -1,0 +1,1095 @@
+[
+  {
+    "session": "Session 1 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/ea95b64c-3a9a-455a-ad5a-b4b7007083d4/4e67d55c-3073-4b22-aeac-b4b7007083de-c464146d-2fb8-4bb5-806d-b4c8002e2f4c.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/ea95b64c-3a9a-455a-ad5a-b4b7007083d4/bc4774be-b4e0-4a1e-aab6-b4c700b128e1.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S1 16/09/2026",
+      "duration": 11340.122,
+      "session_start": 13434029101.231707,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11340.122,
+        "absolute_start": 13434029101.231707,
+        "absolute_end": 13434042600.306389,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.8259773254394531,
+        "relative_end": 12609.017457962036,
+        "absolute_start": 13434029103.057684,
+        "absolute_end": 13434041710.249165,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 904.346,
+            "end": 12244.467999999999
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11340.122,
+        "audio_start": 0,
+        "audio_end": 11340.122,
+        "video_start": 904.346,
+        "video_end": 12244.468,
+        "video_delay": 1.825977
+      }
+    }
+  },
+  {
+    "session": "Session 2 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/2e5abc87-1f60-4e6a-8560-b4b700708446/213db326-49c3-42b0-a25a-b4b70070844c-acf50ae0-8829-4bc1-837e-b4cc0040270d.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/2e5abc87-1f60-4e6a-8560-b4b700708446/164f7b55-fea2-4291-a2fa-b4cb001cd594.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S2 20/09/2026",
+      "duration": 11111.881,
+      "session_start": 13434342298.198555,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11111.881,
+        "absolute_start": 13434342298.198555,
+        "absolute_end": 13434355799.801165,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.9492816925048828,
+        "relative_end": 13503.535835266113,
+        "absolute_start": 13434342300.147837,
+        "absolute_end": 13434355801.73439,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 941.0749999999999,
+            "end": 12052.956
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11111.881,
+        "audio_start": 0,
+        "audio_end": 11111.881,
+        "video_start": 941.075,
+        "video_end": 12052.956,
+        "video_delay": 1.949282
+      }
+    }
+  },
+  {
+    "session": "Session 3 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/6d96bbca-650b-451f-a039-b4b7007084ab/b411134e-41c8-48c7-be20-b4b7007084b5-aa8ff496-649c-48b9-a62b-b4cc004163fc.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/6d96bbca-650b-451f-a039-b4b7007084ab/167e7fbe-4ed0-4654-9b62-b4cb005ec387.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S3 20/09/2026",
+      "duration": 11065.744999999999,
+      "session_start": 13434356700.855148,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11065.744999999999,
+        "absolute_start": 13434356700.855148,
+        "absolute_end": 13434370200.426441,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.5038719177246094,
+        "relative_end": 12873.71110534668,
+        "absolute_start": 13434356702.35902,
+        "absolute_end": 13434369574.566254,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1241.475,
+            "end": 12307.22
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11065.744999999999,
+        "audio_start": 0,
+        "audio_end": 11065.744999999999,
+        "video_start": 1241.475,
+        "video_end": 12307.22,
+        "video_delay": 1.5038719177246094
+      }
+    }
+  },
+  {
+    "session": "Session 4 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/9783021a-e703-413c-bf3b-b4b700708510/f12696fc-d56d-4476-bcba-b4b700708519-5ed2f9a1-a37b-42e7-a48f-b4cf006c1162.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/9783021a-e703-413c-bf3b-b4b700708510/64e34b60-cb3e-4396-a359-b4ce00b11e42.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S4 23/09/2026",
+      "duration": 11167.46,
+      "session_start": 13434633900.82983,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11167.46,
+        "absolute_start": 13434633900.82983,
+        "absolute_end": 13434647399.81714,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.8931255340576172,
+        "relative_end": 12880.233839035034,
+        "absolute_start": 13434633902.722956,
+        "absolute_end": 13434646781.06367,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1044.152,
+            "end": 12211.612
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11167.46,
+        "audio_start": 0,
+        "audio_end": 11167.46,
+        "video_start": 1044.152,
+        "video_end": 12211.612,
+        "video_delay": 1.8931255340576172
+      }
+    }
+  },
+  {
+    "session": "Session 5 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/49c5dc6a-d1e1-4dcb-942a-b4b700708572/ed52e573-9e74-4387-aed5-b4b700708577-bd8e7c1d-c4c5-41c4-a685-b4d700656036.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/49c5dc6a-d1e1-4dcb-942a-b4b700708572/479a5928-3067-46ed-a5d3-b4d500b128c5.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S5 30/09/2026",
+      "duration": 11403.159,
+      "session_start": 13435238701.002113,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11403.159,
+        "absolute_start": 13435238701.002113,
+        "absolute_end": 13435252199.984655,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.8026256561279297,
+        "relative_end": 12706.978122711182,
+        "absolute_start": 13435238702.804739,
+        "absolute_end": 13435251407.980236,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1054.894,
+            "end": 12458.053
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11403.159,
+        "audio_start": 0,
+        "audio_end": 11403.159,
+        "video_start": 1054.894,
+        "video_end": 12458.053,
+        "video_delay": 1.8026256561279297
+      }
+    }
+  },
+  {
+    "session": "Session 6 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/ecaccba4-dd80-484a-9800-b4b7007085d0/89a29a09-796e-4228-9c40-b4b7007085d5-233b5375-bd2c-4a4d-bb09-b4da003a6aa9.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/ecaccba4-dd80-484a-9800-b4b7007085d0/e4f9b22c-7003-4b31-9b12-b4d9001cd66a.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S6 04/10/2026",
+      "duration": 11141.342999999999,
+      "session_start": 13435551900.81462,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11141.342999999999,
+        "absolute_start": 13435551900.81462,
+        "absolute_end": 13435565399.911316,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.8262996673583984,
+        "relative_end": 13500.888820648193,
+        "absolute_start": 13435551902.640919,
+        "absolute_end": 13435565401.70344,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 955.8969999999999,
+            "end": 12097.238999999998
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11141.342999999999,
+        "audio_start": 0,
+        "audio_end": 11141.342999999999,
+        "video_start": 955.8969999999999,
+        "video_end": 12097.238999999998,
+        "video_delay": 1.8262996673583984
+      }
+    }
+  },
+  {
+    "session": "Session 7 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/71e277d9-b8c4-46a3-bcba-b4b700708626/35b4f870-035c-4b0c-8385-b4b70070862e-c3ffd46e-d6b5-4eeb-9082-b4da003a95eb.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/71e277d9-b8c4-46a3-bcba-b4b700708626/305905b2-d737-4bdd-8410-b4d9005ec101.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S7 04/10/2026",
+      "duration": 11008.086,
+      "session_start": 13435566298.643715,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11008.086,
+        "absolute_start": 13435566298.643715,
+        "absolute_end": 13435579800.251825,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.4502506256103516,
+        "relative_end": 12690.791580200195,
+        "absolute_start": 13435566300.093966,
+        "absolute_end": 13435578989.435295,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1206.485,
+            "end": 12214.571
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11008.086,
+        "audio_start": 0,
+        "audio_end": 11008.086,
+        "video_start": 1206.485,
+        "video_end": 12214.571,
+        "video_delay": 1.4502506256103516
+      }
+    }
+  },
+  {
+    "session": "Session 8 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/f9bc24fa-b17b-418e-88f6-b4b7007086a5/b2771acd-1379-4895-bfdc-b4b7007086aa-2c4b1b8e-f319-43b0-95f4-b4dd0023723a.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/f9bc24fa-b17b-418e-88f6-b4b7007086a5/1c193708-c3b2-4404-9204-b4dc00b0fa26.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S8 07/10/2026",
+      "duration": 11177.287999999999,
+      "session_start": 13435843501.206383,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11177.287999999999,
+        "absolute_start": 13435843501.206383,
+        "absolute_end": 13435857000.167234,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.9930286407470703,
+        "relative_end": 13503.226587295532,
+        "absolute_start": 13435843503.199411,
+        "absolute_end": 13435857004.43297,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 981.6429999999999,
+            "end": 12158.930999999999
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11177.287999999999,
+        "audio_start": 0,
+        "audio_end": 11177.287999999999,
+        "video_start": 981.6429999999999,
+        "video_end": 12158.930999999999,
+        "video_delay": 1.9930286407470703
+      }
+    }
+  },
+  {
+    "session": "Session 9 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/291c26c3-0c83-43cb-86c8-b4b700708715/9a4b8daa-5c95-41bb-b558-b4b70070871a-f776e470-9c75-47fd-9e71-b4e4002f8d82.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/291c26c3-0c83-43cb-86c8-b4b700708715/2f1f1a4d-6f37-433d-bf6d-b4e300b1284b.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S9 14/10/2026",
+      "duration": 11042.028999999999,
+      "session_start": 13436448301.34265,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11042.028999999999,
+        "absolute_start": 13436448301.34265,
+        "absolute_end": 13436461800.413504,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.7290153503417969,
+        "relative_end": 13501.328489303589,
+        "absolute_start": 13436448303.071665,
+        "absolute_end": 13436461802.671139,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1018.67,
+            "end": 12060.698999999999
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11042.028999999999,
+        "audio_start": 0,
+        "audio_end": 11042.028999999999,
+        "video_start": 1018.67,
+        "video_end": 12060.698999999999,
+        "video_delay": 1.7290153503417969
+      }
+    }
+  },
+  {
+    "session": "Session 10 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/335fe056-6d49-4cbb-a788-b4b70070877c/0aca9d86-f450-405d-9925-b4b700708787-c0410642-656f-491e-829d-b4f2001d87ad.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/335fe056-6d49-4cbb-a788-b4b70070877c/1d942f2d-05fd-448a-8a1e-b4f100b128b7.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S10 28/10/2026",
+      "duration": 11209.496,
+      "session_start": 13437657901.1943,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11209.496,
+        "absolute_start": 13437657901.1943,
+        "absolute_end": 13437671400.167154,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.8503913879394531,
+        "relative_end": 13500.682884216309,
+        "absolute_start": 13437657903.044691,
+        "absolute_end": 13437671401.877184,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1067.771,
+            "end": 12277.267
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11209.496,
+        "audio_start": 0,
+        "audio_end": 11209.496,
+        "video_start": 1067.771,
+        "video_end": 12277.267,
+        "video_delay": 1.8503913879394531
+      }
+    }
+  },
+  {
+    "session": "Session 11 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/eff7300f-dc72-40c3-9d60-b4b7007087f6/ddc25542-55c0-4f53-b93d-b4b700708800-be13c148-7086-447e-b523-b4f6001fa2fd.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/eff7300f-dc72-40c3-9d60-b4b7007087f6/e748f970-9d78-428a-87dc-b4f5001cd86e.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S11 01/11/2026",
+      "duration": 11115.311,
+      "session_start": 13437971101.27397,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11115.311,
+        "absolute_start": 13437971101.27397,
+        "absolute_end": 13437984600.743443,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.0467987060546875,
+        "relative_end": 13501.029132843018,
+        "absolute_start": 13437971103.320768,
+        "absolute_end": 13437984602.303102,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 985.846,
+            "end": 12101.157
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11115.311,
+        "audio_start": 0,
+        "audio_end": 11115.311,
+        "video_start": 985.846,
+        "video_end": 12101.157,
+        "video_delay": 2.0467987060546875
+      }
+    }
+  },
+  {
+    "session": "Session 12 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/3c9385d6-0844-487f-9eb6-b4b700708867/c62a7c57-e245-4544-9309-b4b70070886d-1c315dd9-f972-4a50-8432-b4f6001f6a36.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/3c9385d6-0844-487f-9eb6-b4b700708867/785716c8-109f-48ba-a05d-b4f5005ec22e.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S12 01/11/2026",
+      "duration": 11024.582999999999,
+      "session_start": 13437985500.520327,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11024.582999999999,
+        "absolute_start": 13437985500.520327,
+        "absolute_end": 13437999000.484932,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.3845939636230469,
+        "relative_end": 13501.128757476807,
+        "absolute_start": 13437985501.90492,
+        "absolute_end": 13437999001.649084,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1251.9759999999999,
+            "end": 12276.559
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11024.582999999999,
+        "audio_start": 0,
+        "audio_end": 11024.582999999999,
+        "video_start": 1251.9759999999999,
+        "video_end": 12276.559,
+        "video_delay": 1.3845939636230469
+      }
+    }
+  },
+  {
+    "session": "Session 13 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c310003f-68eb-4507-80a4-b4b7007088ce/d9766feb-d73a-4013-b666-b4b7007088d8-4d47d154-7810-4c70-9392-b4f9001d2e7b.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c310003f-68eb-4507-80a4-b4b7007088ce/01827013-cd78-4f86-bd90-b4f800b277d3.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S13 04/11/2026",
+      "duration": 11527.237,
+      "session_start": 13438262982.410152,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11527.237,
+        "absolute_start": 13438262982.410152,
+        "absolute_end": 13438276199.988497,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 5.547098159790039,
+        "relative_end": 13219.1846408844,
+        "absolute_start": 13438262987.95725,
+        "absolute_end": 13438276201.594793,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 748.116,
+            "end": 12275.353
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11527.237,
+        "audio_start": 0,
+        "audio_end": 11527.237,
+        "video_start": 748.116,
+        "video_end": 12275.353,
+        "video_delay": 5.547098159790039
+      }
+    }
+  },
+  {
+    "session": "Session 14 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/3f4ee8f2-f84e-4a53-9158-b4b70070893d/f8a86e1d-9468-4a51-a39d-b4b700708943-63c8d3df-9df3-406b-be39-b4fd00410a58.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/3f4ee8f2-f84e-4a53-9158-b4b70070893d/c818b550-9d6a-4273-bc5b-b4fc001cd9b0.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S14 08/11/2026",
+      "duration": 11303.275,
+      "session_start": 13438575901.260757,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11303.275,
+        "absolute_start": 13438575901.260757,
+        "absolute_end": 13438589400.202484,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.7529926300048828,
+        "relative_end": 13500.879276275635,
+        "absolute_start": 13438575903.01375,
+        "absolute_end": 13438589402.140034,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1011.6619999999999,
+            "end": 12314.937
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11303.275,
+        "audio_start": 0,
+        "audio_end": 11303.275,
+        "video_start": 1011.6619999999999,
+        "video_end": 12314.937,
+        "video_delay": 1.7529926300048828
+      }
+    }
+  },
+  {
+    "session": "Session 15 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/811fc7dc-7494-473a-9944-b4b7007089b2/1a763ec5-5c35-4838-984c-b4b7007089ba-6df49992-f6a7-40ef-b8c2-b4fd00412eaa.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/811fc7dc-7494-473a-9944-b4b7007089b2/f2638671-266d-4d2c-b761-b4fc005ec3b1.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S15 08/11/2026",
+      "duration": 10997.686,
+      "session_start": 13438590300.43146,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 10997.686,
+        "absolute_start": 13438590300.43146,
+        "absolute_end": 13438603800.392937,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.9745655059814453,
+        "relative_end": 13502.214149475098,
+        "absolute_start": 13438590302.406025,
+        "absolute_end": 13438603802.645609,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1481.2849999999999,
+            "end": 12478.971
+          }
+        ]
+      },
+      "cut": {
+        "duration": 10997.686,
+        "audio_start": 0,
+        "audio_end": 10997.686,
+        "video_start": 1481.2849999999999,
+        "video_end": 12478.971,
+        "video_delay": 1.9745655059814453
+      }
+    }
+  },
+  {
+    "session": "Session 16 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/16c019f1-85d0-4512-92cf-b4b700708a28/e493000c-4ddd-4973-8e84-b4b700708a33-7be34c5a-cac7-48a2-b3e6-b5000026efda.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/16c019f1-85d0-4512-92cf-b4b700708a28/aaed859b-41b2-44c0-b30a-b4ff00b127db.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S16 11/11/2026",
+      "duration": 10871.912,
+      "session_start": 13438867501.076914,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 10871.912,
+        "absolute_start": 13438867501.076914,
+        "absolute_end": 13438881000.618261,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.102132797241211,
+        "relative_end": 13501.17826461792,
+        "absolute_start": 13438867503.179047,
+        "absolute_end": 13438881002.255178,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1067.279,
+            "end": 11939.191
+          }
+        ]
+      },
+      "cut": {
+        "duration": 10871.912,
+        "audio_start": 0,
+        "audio_end": 10871.912,
+        "video_start": 1067.279,
+        "video_end": 11939.191,
+        "video_delay": 2.102132797241211
+      }
+    }
+  },
+  {
+    "session": "Session 17 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/b2ee354e-41d0-4bf1-aa8b-b4b700708aa2/f8cf3fd5-dc6a-43a3-9954-b4b700708aac-b1dadbd6-c633-4d9e-8553-b50300c30c47.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/b2ee354e-41d0-4bf1-aa8b-b4b700708aa2/640e4384-fc60-4207-bc2a-b503001cd7c7.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S17 15/11/2026",
+      "duration": 11105.699999999999,
+      "session_start": 13439180701.354263,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11105.699999999999,
+        "absolute_start": 13439180701.354263,
+        "absolute_end": 13439194200.30576,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.7800750732421875,
+        "relative_end": 13501.50605583191,
+        "absolute_start": 13439180703.134338,
+        "absolute_end": 13439194202.86032,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 935.817,
+            "end": 12041.517
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11105.699999999999,
+        "audio_start": 0,
+        "audio_end": 11105.699999999999,
+        "video_start": 935.817,
+        "video_end": 12041.517,
+        "video_delay": 1.7800750732421875
+      }
+    }
+  },
+  {
+    "session": "Session 18 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/92c7e66b-d359-434e-a5f5-b4b700708b18/4b030774-de75-4e28-9ac2-b4b700708b21-b0afb33e-9a49-4210-a22e-b50300c336c6.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/92c7e66b-d359-434e-a5f5-b4b700708b18/96fb3ed3-10a2-42a5-9ee7-b503005ec227.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S18 15/11/2026",
+      "duration": 11746.706,
+      "session_start": 13439195099.44933,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11746.706,
+        "absolute_start": 13439195099.44933,
+        "absolute_end": 13439208600.90958,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.6785087585449219,
+        "relative_end": 13502.739322662354,
+        "absolute_start": 13439195101.127838,
+        "absolute_end": 13439208602.188652,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1187.0739999999998,
+            "end": 12933.78
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11746.706,
+        "audio_start": 0,
+        "audio_end": 11746.706,
+        "video_start": 1187.0739999999998,
+        "video_end": 12933.78,
+        "video_delay": 1.6785087585449219
+      }
+    }
+  },
+  {
+    "session": "Session 19 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/95d810c8-2d40-4952-909b-b4b700708b81/54a30b49-035f-4a4e-8e0f-b4b700708b86-83696b1b-966d-4c3e-9ef0-b5070024f080.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/95d810c8-2d40-4952-909b-b4b700708b81/361b7352-25a3-415e-a413-b50600b1298f.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S19 18/11/2026",
+      "duration": 11589.769,
+      "session_start": 13439472301.355747,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11589.769,
+        "absolute_start": 13439472301.355747,
+        "absolute_end": 13439485799.80504,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.84747314453125,
+        "relative_end": 13500.54638671875,
+        "absolute_start": 13439472303.20322,
+        "absolute_end": 13439485801.902134,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1088.279,
+            "end": 12678.048
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11589.769,
+        "audio_start": 0,
+        "audio_end": 11589.769,
+        "video_start": 1088.279,
+        "video_end": 12678.048,
+        "video_delay": 1.84747314453125
+      }
+    }
+  },
+  {
+    "session": "Session 20 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/9aff9b86-052d-4143-9888-b4b700708be2/de69f60a-1997-4a7c-9919-b4b700708bec-13d7aa74-444d-4adb-89cc-b50b0053733e.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/9aff9b86-052d-4143-9888-b4b700708be2/a4ab8a36-cfb1-4f5b-90a2-b50a001cd759.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S20 22/11/2026",
+      "duration": 11146.179,
+      "session_start": 13439785501.16415,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11146.179,
+        "absolute_start": 13439785501.16415,
+        "absolute_end": 13439799000.112831,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.705352783203125,
+        "relative_end": 13500.844314575195,
+        "absolute_start": 13439785503.869503,
+        "absolute_end": 13439799002.008465,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1035.3429999999998,
+            "end": 12181.522
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11146.179,
+        "audio_start": 0,
+        "audio_end": 11146.179,
+        "video_start": 1035.3429999999998,
+        "video_end": 12181.522,
+        "video_delay": 2.705352783203125
+      }
+    }
+  },
+  {
+    "session": "Session 21 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/d28bf09c-9f01-438f-a7f8-b4b700708c5d/80993307-a932-45ed-a234-b4b700708c67-bdc9192a-dd34-4cb3-a7b3-b50b0045f62c.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/d28bf09c-9f01-438f-a7f8-b4b700708c5d/adc67c91-9e2e-4ab0-a02d-b50a005ec08d.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S21 22/11/2026",
+      "duration": 11491.737,
+      "session_start": 13439799898.364708,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11491.737,
+        "absolute_start": 13439799898.364708,
+        "absolute_end": 13439813400.319937,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.3203163146972656,
+        "relative_end": 13503.430019378662,
+        "absolute_start": 13439799899.685024,
+        "absolute_end": 13439813401.794727,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1194.799,
+            "end": 12686.536
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11491.737,
+        "audio_start": 0,
+        "audio_end": 11491.737,
+        "video_start": 1194.799,
+        "video_end": 12686.536,
+        "video_delay": 1.3203163146972656
+      }
+    }
+  },
+  {
+    "session": "Session 22 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/f96ca174-bbe5-41a1-8f51-b4b700708cd7/3806670d-b568-4f63-b0be-b4b700708cdb-6703f73a-7dbf-4c74-be19-b50e0030c6e4.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/f96ca174-bbe5-41a1-8f51-b4b700708cd7/4dd1f87a-2940-4aa9-b571-b50d00b1291e.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S22 25/11/2026",
+      "duration": 11596.807999999999,
+      "session_start": 13440077100.973808,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11596.807999999999,
+        "absolute_start": 13440077100.973808,
+        "absolute_end": 13440090600.407063,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.0538368225097656,
+        "relative_end": 13501.768270492554,
+        "absolute_start": 13440077103.027645,
+        "absolute_end": 13440090602.742079,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 992.6949999999999,
+            "end": 12589.502999999999
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11596.807999999999,
+        "audio_start": 0,
+        "audio_end": 11596.807999999999,
+        "video_start": 992.6949999999999,
+        "video_end": 12589.502999999999,
+        "video_delay": 2.0538368225097656
+      }
+    }
+  },
+  {
+    "session": "Session 23 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/67e3d0ac-8df5-46f4-8373-b4b700708d5b/d57f5e5f-12b2-46ba-874d-b4b700708d6f-7e3aeb82-654a-4e05-88ae-b5110092c75a.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/67e3d0ac-8df5-46f4-8373-b4b700708d5b/e826d0c1-d458-4726-af24-b511001cd767.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S23 29/11/2026",
+      "duration": 11095.546999999999,
+      "session_start": 13440390300.992235,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11095.546999999999,
+        "absolute_start": 13440390300.992235,
+        "absolute_end": 13440403799.946844,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.1973094940185547,
+        "relative_end": 13503.191860198975,
+        "absolute_start": 13440390303.189545,
+        "absolute_end": 13440403804.184095,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1007.0999999999999,
+            "end": 12102.646999999999
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11095.546999999999,
+        "audio_start": 0,
+        "audio_end": 11095.546999999999,
+        "video_start": 1007.0999999999999,
+        "video_end": 12102.646999999999,
+        "video_delay": 2.1973094940185547
+      }
+    }
+  },
+  {
+    "session": "Session 24 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/59ca4a94-777f-4eaa-8b0d-b4b700708deb/7f456cc6-424d-428d-bbba-b4b700708df6-c630539a-bad2-4893-bb90-b51200858d1e.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/59ca4a94-777f-4eaa-8b0d-b4b700708deb/a17b727d-685c-426c-929a-b511005ec236.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S24 29/11/2026",
+      "duration": 11401.936,
+      "session_start": 13440404699.599976,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 11401.936,
+        "absolute_start": 13440404699.599976,
+        "absolute_end": 13440417679.550406,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 1.6194896697998047,
+        "relative_end": 12981.387323379517,
+        "absolute_start": 13440404701.219465,
+        "absolute_end": 13440417680.987299,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1253.748,
+            "end": 12655.684
+          }
+        ]
+      },
+      "cut": {
+        "duration": 11401.936,
+        "audio_start": 0,
+        "audio_end": 11401.936,
+        "video_start": 1253.748,
+        "video_end": 12655.684,
+        "video_delay": 1.6194896697998047
+      }
+    }
+  },
+  {
+    "session": "Session 25 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c5a1d1a3-316d-4271-96aa-b4b700708e62/6ffff01d-2c24-4a70-a3cf-b4b700708e6c-ae95c9a2-a4b5-4820-9f97-b515002185d7.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c5a1d1a3-316d-4271-96aa-b4b700708e62/4506be7c-235b-4d3d-93f7-b51400b12775.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S25 02/12/2026",
+      "duration": 12312.821,
+      "session_start": 13440681900.648918,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 12312.821,
+        "absolute_start": 13440681900.648918,
+        "absolute_end": 13440695400.575392,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.1022090911865234,
+        "relative_end": 13504.315895080566,
+        "absolute_start": 13440681902.751127,
+        "absolute_end": 13440695404.964813,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 956.8299999999999,
+            "end": 13269.651
+          }
+        ]
+      },
+      "cut": {
+        "duration": 12312.821,
+        "audio_start": 0,
+        "audio_end": 12312.821,
+        "video_start": 956.8299999999999,
+        "video_end": 13269.651,
+        "video_delay": 2.1022090911865234
+      }
+    }
+  },
+  {
+    "session": "Session 26 Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/fd2d0d36-9042-40c4-8577-b4b700708ed3/4665ecf0-10e5-4fcc-be7b-b4b700708ede-ae4148c0-b338-4295-a967-b51c0026ca8c.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/fd2d0d36-9042-40c4-8577-b4b700708ed3/caa9868e-9ab2-423f-a3df-b51b00b12580.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S26 09/12/2026",
+      "duration": 12393.212,
+      "session_start": 13441286700.903736,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 12393.212,
+        "absolute_start": 13441286700.903736,
+        "absolute_end": 13441300200.41477,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.4024391174316406,
+        "relative_end": 13501.338464736938,
+        "absolute_start": 13441286703.306175,
+        "absolute_end": 13441300202.2422,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1003.0039999999999,
+            "end": 13396.216
+          }
+        ]
+      },
+      "cut": {
+        "duration": 12393.212,
+        "audio_start": 0,
+        "audio_end": 12393.212,
+        "video_start": 1003.0039999999999,
+        "video_end": 13396.216,
+        "video_delay": 2.4024391174316406
+      }
+    }
+  },
+  {
+    "session": "QP M14 Class 1 Mock Review Session Recap Video",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/68f37048-1d5f-483c-b334-b4b700708f44/7d59374d-6c1f-44ca-94ce-b4b700708f4d-aaf8bc80-9030-4ddf-987a-b523002483de.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/68f37048-1d5f-483c-b334-b4b700708f44/3decf58b-8405-413c-a20c-b52200b12761.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "QP M14 Class 1 - Pason Ngan S27 16/12/2026",
+      "duration": 12396.401,
+      "session_start": 13441891500.840704,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 12396.401,
+        "absolute_start": 13441891500.840704,
+        "absolute_end": 13441905000.421177,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.3463993072509766,
+        "relative_end": 13502.53422164917,
+        "absolute_start": 13441891503.187103,
+        "absolute_end": 13441905003.374926,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 1010.727,
+            "end": 13407.128
+          }
+        ]
+      },
+      "cut": {
+        "duration": 12396.401,
+        "audio_start": 0,
+        "audio_end": 12396.401,
+        "video_start": 1010.727,
+        "video_end": 13407.128,
+        "video_delay": 2.3463993072509766
+      }
+    }
+  },
+  {
+    "session": "Bonus 1",
+    "audio": null,
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c9a46afb-f858-4866-a00a-b46c0032daef/72bd9c8d-e951-45cc-8124-b46c0032daf4-79ccae14-8ab8-4c96-af9c-b46c003526fa.hls/master.panobf2",
+    "muxed": true
+  },
+  {
+    "session": "Bonus 2",
+    "audio": null,
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/afc71e9e-b8f0-4bbc-b51a-b449003482ff/588d6b8a-26a2-452a-9069-b44900348307-7f9e90e7-452d-4799-bfb1-b4490036ae08.hls/master.panobf2",
+    "muxed": true
+  },
+  {
+    "session": "Bonus 3",
+    "audio": null,
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/7eb96e18-c57f-474b-aae2-b46c0032db13/9eba041e-6753-42b6-93c6-b46c0032db18-90e0ab53-5f6d-46a1-bae1-b46c0038ec2d.hls/master.panobf2",
+    "muxed": true
+  },
+  {
+    "session": "Bonus 4",
+    "audio": null,
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/4a585af1-6067-4eff-a21e-b46c0032da4b/cede5944-ed75-47d8-8fd6-b46c0032da51-d86cb686-2e58-431b-a700-b46c0036f50c.hls/master.panobf2",
+    "muxed": true
+  },
+  {
+    "session": "Bonus 5",
+    "audio": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c7d6fddd-3710-4b8e-9b6d-b520003a5789/498c2516-6b29-43e2-91d6-b520003a578f-3d34a38e-a7ed-452d-8269-b5200040b012.hls/master.panobf2",
+    "video": "https://s-cloudfront.cdn.ap.panopto.com/sessions/c7d6fddd-3710-4b8e-9b6d-b520003a5789/e775a94b-7986-4c50-bf24-b520003b1d09.screen.hls/master.panobf2",
+    "edit": {
+      "session_name": "Extra Notes for current hot topics (Part 2): FIHV",
+      "duration": 3288.4579999999996,
+      "session_start": 13425561901.24959,
+      "audio": {
+        "relative_start": 0,
+        "relative_end": 3288.4579999999996,
+        "absolute_start": 13425561901.24959,
+        "absolute_end": 13425575400.725063,
+        "segments": null
+      },
+      "video": {
+        "relative_start": 2.0620594024658203,
+        "relative_end": 12745.127241134644,
+        "absolute_start": 13425561903.31165,
+        "absolute_end": 13425574646.376831,
+        "segments": [
+          {
+            "relative_start": 0,
+            "start": 4950.369,
+            "end": 8006.228999999999
+          },
+          {
+            "relative_start": 3055.8599999999997,
+            "start": 8918.554,
+            "end": 9151.152
+          }
+        ]
+      },
+      "cut": {
+        "duration": 3288.4579999999996,
+        "audio_start": 0,
+        "audio_end": 3288.4579999999996,
+        "video_start": 4950.369,
+        "video_end": 9151.152,
+        "video_delay": 2.0620594024658203
+      }
+    }
+  }
+]
