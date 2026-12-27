@@ -1,0 +1,4 @@
+{
+  "platform": "windows",
+  "install": "python -m pip install pyinstaller"
+}
