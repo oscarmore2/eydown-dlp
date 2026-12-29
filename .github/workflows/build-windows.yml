@@ -1,0 +1,60 @@
+name: Build Windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        run: python -m pip install pyinstaller
+
+      - name: Download yt-dlp
+        shell: powershell
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe" -OutFile "windows/yt-dlp.exe"
+          .\windows\yt-dlp.exe --version
+
+      - name: Download ffmpeg
+        shell: powershell
+        run: |
+          Invoke-WebRequest -Uri "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip" -OutFile "ffmpeg.zip"
+          Expand-Archive -Path "ffmpeg.zip" -DestinationPath "ffmpeg-dl" -Force
+          $ffmpeg = Get-ChildItem -Path "ffmpeg-dl" -Recurse -Filter "ffmpeg.exe" | Select-Object -First 1
+          $ffprobe = Get-ChildItem -Path "ffmpeg-dl" -Recurse -Filter "ffprobe.exe" | Select-Object -First 1
+          if (-not $ffmpeg) { throw "ffmpeg.exe not found in download" }
+          Copy-Item $ffmpeg.FullName "windows/ffmpeg.exe"
+          if ($ffprobe) { Copy-Item $ffprobe.FullName "windows/ffprobe.exe" }
+          .\windows\ffmpeg.exe -version
+
+      - name: Build Windows release
+        run: python windows/build_windows.py
+
+      - name: Zip release
+        shell: powershell
+        run: Compress-Archive -Path "windows/release/*" -DestinationPath "EY-Recap-Downloader-windows.zip" -Force
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EY-Recap-Downloader-windows
+          path: EY-Recap-Downloader-windows.zip
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: windows-20261227
+          name: Windows 2026-12-27
+          files: EY-Recap-Downloader-windows.zip
+          fail_on_unmatched_files: true
